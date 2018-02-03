@@ -1,19 +1,30 @@
-Course Registration App
-Description: It’s an app to enroll for courses. It contains 4 pages:
-Index page: displays form to be filled by students containing details of his/her name, email, Level of education- Graduate/Under graduate, Semester- Spring/Summer/Fall, Career option- Computer Science/Law. Once student fills all details on click on submit, courses page is loaded.
-Display courses page: displays all courses available depending upon the data provided by student in index page. Course details include course name, location of class, meeting dates, instructors, MOOCS link for the course, pre-requisites, course description, credit hours and reviews by previous students. It also displays course image and enroll button. Clicking on either would redirect to course registration page.
-Course registration page:  displays totals seats and remaining seats for the course student chose to enroll. On clicking enroll student would be enrolled into the course. If the course seats are full then it displays an alert saying no more seats are available to enroll.
-Registration success page: displays registration success message along with updated remaining seats of the course.
+**# Course Registration App**
 
-Detailed explanation with screenshots:
-	Index page: 
+**Description:** It’s an app to enroll for courses. It contains 4 pages:
+
+**Index page:** displays form to be filled by students containing details of his/her name, email, Level of education- Graduate/Under graduate, Semester- Spring/Summer/Fall, Career option- Computer Science/Law. Once student fills all details on click on submit, courses page is loaded.
+
+**Display courses page:** displays all courses available depending upon the data provided by student in index page. Course details include course name, location of class, meeting dates, instructors, MOOCS link for the course, pre-requisites, course description, credit hours and reviews by previous students. It also displays course image and enroll button. Clicking on either would redirect to course registration page.
+
+**Course registration page:**  displays totals seats and remaining seats for the course student chose to enroll. On clicking enroll student would be enrolled into the course. If the course seats are full then it displays an alert saying no more seats are available to enroll.
+
+**Registration success page:** displays registration success message along with updated remaining seats of the course.
+
+**### Detailed explanation with screenshots:**
+
+**1. Index page: **
+
 Screenshot of this page in various devices is shown below:
+
 Laptop view:
+
  
 Mobile view:
+
  
 
 Responsive view:
+
  
 This page contains a form whose code is shown below:
  
