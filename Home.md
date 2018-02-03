@@ -35,7 +35,7 @@ Upon submit button click, data filled by user is saved in local storage and redi
 Also, all courses details are stored in local storage. Code is below:
  
 
-**2. Display courses page: **
+**2. Display courses page:**
 Screenshot of this page in various devices is shown below:
 Laptop view:
 User input:
