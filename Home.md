@@ -1,4 +1,4 @@
-**# Course Registration App**
+**Course Registration App**
 
 **Description:** It’s an app to enroll for courses. It contains 4 pages:
 
@@ -10,9 +10,9 @@
 
 **Registration success page:** displays registration success message along with updated remaining seats of the course.
 
-**### Detailed explanation with screenshots:**
+**Detailed explanation with screenshots:**
 
-**1. Index page: **
+**1. Index page:**
 
 Screenshot of this page in various devices is shown below:
 
@@ -66,7 +66,7 @@ Courses are displayed using user’s input through the following code:
  
 
 
-	Register courses page: This page displays total and remaining seats for the course.
+**3. Register courses page:** This page displays total and remaining seats for the course.
 Screenshots are below:
  
 
@@ -83,7 +83,7 @@ Html view:
 Alert shown upon enroll click for the course having 0 seats:
  
 
-	Registration success page:
+**4.Registration success page:**
 Upon enroll button click in the registration page, user is redirected to the success page:
  
 Responsive view:
