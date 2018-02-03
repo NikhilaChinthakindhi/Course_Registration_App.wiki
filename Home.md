@@ -18,22 +18,33 @@ Screenshot of this page in various devices is shown below:
 
 Laptop view:
 
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/1_1.jpg)
+
  
 Mobile view:
 
- 
+ ![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/1_2.jpg)
+
 
 Responsive view:
 
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/1_3.jpg)
  
+
 This page contains a form whose code is shown below:
  
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/1_4.jpg)
+
 
 Upon submit button click, data filled by user is saved in local storage and redirected to display courses page. Code is shown below:
  
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/1_5.jpg)
+
 
 Also, all courses details are stored in local storage. Code is below:
  
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/1_6.jpg)
+
 
 **2. Display courses page:**
 Screenshot of this page in various devices is shown below:
