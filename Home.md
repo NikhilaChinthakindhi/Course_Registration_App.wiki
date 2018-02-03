@@ -52,39 +52,39 @@ Screenshot of this page in various devices is shown below:
 
 Laptop view:
 
-![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_1.jpg)
-
 User input:
- 
-![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_2.jpg)
 
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_1.jpg)
+ 
 
 Display courses page displaying law courses:
 
-![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_3.jpg) 
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_2.jpg)
 
 
 Responsive view:
 
-![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_4.jpg) 
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_3.jpg) 
 
 
 MOOCS link tab showing MOOCS link for the course. Upon clicking the link user is redirected to online course page:
 
-![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_5.jpg)
- 
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_4.jpg) 
+
 
 Other details tab showing course url and description:
 
-![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_6.jpg)
- 
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_5.jpg)
+
 
 Reviews tab showing previous students reviews:
 
-![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_7.jpg)
- 
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_6.jpg)
+
 
 Courses are displayed using bootstrap 4 cards:
+
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_7.jpg)
 
 ![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_8.jpg)
  
@@ -96,33 +96,50 @@ Courses are displayed using user’s input through the following code:
 
 
 **3. Register courses page:** This page displays total and remaining seats for the course.
+
 Screenshots are below:
  
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/3_1.jpg)
 
 Responsive view:
  
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/3_2.jpg)
+
 
 Depending on user’s input course details are obtained from local storage and displayed:
+
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/3_3.jpg)
  
+
 Values are then assigned to display. If remaining seats are 0, alert is shown. Upon click on enroll button remaining seats are reduced by 1. Code for this is below:
+
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/3_4.jpg)
  
 Html view:
  
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/3_5.jpg)
+
 
 Alert shown upon enroll click for the course having 0 seats:
  
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/3_6.jpg)
+
 
 **4.Registration success page:**
 Upon enroll button click in the registration page, user is redirected to the success page:
  
+ ![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/4_1.jpg)
+
 Responsive view:
- 
+ ![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/4_2.jpg)
+
 
 Html page is below:
- 
+ ![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/4_3.jpg)
+
 
 These values are assigned in javascript file shown below:
  
-
+ ![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/4_4.jpg)
 
 
