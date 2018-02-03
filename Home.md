@@ -47,34 +47,52 @@ Also, all courses details are stored in local storage. Code is below:
 
 
 **2. Display courses page:**
+
 Screenshot of this page in various devices is shown below:
+
 Laptop view:
+
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_1.jpg)
+
 User input:
  
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_2.jpg)
+
 
 Display courses page displaying law courses:
- 
+
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_3.jpg) 
+
 
 Responsive view:
- 
+
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_4.jpg) 
+
 
 MOOCS link tab showing MOOCS link for the course. Upon clicking the link user is redirected to online course page:
+
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_5.jpg)
  
+
 Other details tab showing course url and description:
+
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_6.jpg)
  
-
-
 
 Reviews tab showing previous students reviews:
+
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_7.jpg)
  
 
 Courses are displayed using bootstrap 4 cards:
- 
 
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_8.jpg)
  
 
 Courses are displayed using user’s input through the following code:
  
+![](https://github.com/NikhilaChinthakindhi/Course_Registration_App/blob/master/images/2_9.jpg)
+
 
 
 **3. Register courses page:** This page displays total and remaining seats for the course.
