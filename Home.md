@@ -32,14 +32,10 @@ This page contains a form whose code is shown below:
 Upon submit button click, data filled by user is saved in local storage and redirected to display courses page. Code is shown below:
  
 
-
-
-
-
 Also, all courses details are stored in local storage. Code is below:
  
 
-	Display courses page: 
+**2. Display courses page: **
 Screenshot of this page in various devices is shown below:
 Laptop view:
 User input:
